@@ -1,0 +1,26 @@
+:root{
+    --primary-sorath-color: #ffcc00;
+    --secondary-sorath-color: #071c1f;
+    --body-sorath-font: 'montserrat', sans-serif;
+}
+
+body{
+    font-family: var(--body-sorath-font) !important;
+}
+#main-navbar a {
+    font-weight: 600;
+    color: var(--secondary-sorath-color);
+}
+#main-navbar a:hover, #main-navbar .active {
+    font-weight: 600;
+    color: var(--primary-sorath-color);
+}
+.search-btn
+ {
+    background: transparent !important;
+    color: var(--secondary-sorath-color)!important;
+}
+svg.curve-path-sorath {
+    margin-top: -150px;
+    width: 100%;
+}
