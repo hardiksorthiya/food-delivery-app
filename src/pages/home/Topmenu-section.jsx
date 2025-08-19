@@ -1,52 +1,61 @@
+import pizzaImage from '../../assets/images/home/pizza.png';
+import broastimage from '../../assets/images/home/broast.png';
+import chickenImage from '../../assets/images/home/chiken.png';
+import burgerImage from '../../assets/images/home/burger.png';
+import dessertImage from '../../assets/images/home/desserts.png';
+import sandImage from '../../assets/images/home/sandwiches.png';
+import pastaImage from '../../assets/images/home/pasta.png';
+import shakesImage from '../../assets/images/home/shakes.png';
+
 
 const foodItems = [
   {
     id: 1,
     name: 'Pizza',
     count: '15 Restaurants Products',
-    image: 'https://cdn-icons-png.flaticon.com/512/3595/3595455.png',
+    image: pizzaImage, // Adjusted path to match the assets structure
   },
   {
     id: 2,
     name: 'Broast',
     count: '4 Restaurants Products',
-    image: 'https://cdn-icons-png.flaticon.com/512/2705/2705104.png',
+    image: broastimage,
   },
   {
     id: 3,
     name: 'Chicken',
     count: '7 Restaurants Products',
-    image: 'https://cdn-icons-png.flaticon.com/512/657/657977.png',
+    image: chickenImage,
   },
   {
     id: 4,
     name: 'Burgers',
     count: '20 Restaurants Products',
-    image: 'https://cdn-icons-png.flaticon.com/512/1046/1046784.png',
+    image: burgerImage,
   },
   {
     id: 5,
     name: 'Dessert',
     count: '10 Restaurants Products',
-    image: 'https://cdn-icons-png.flaticon.com/512/1702/1702109.png',
+    image: dessertImage,
   },
   {
     id: 6,
     name: 'Wraps',
     count: '9 Restaurants Products',
-    image: 'https://cdn-icons-png.flaticon.com/512/2674/2674478.png',
+    image: sandImage,
   },
   {
     id: 7,
     name: 'Pasta',
     count: '11 Restaurants Products',
-    image: 'https://cdn-icons-png.flaticon.com/512/3480/3480741.png',
+    image: pastaImage,
   },
   {
     id: 8,
     name: 'Chocolate',
     count: '6 Restaurants Products',
-    image: 'https://cdn-icons-png.flaticon.com/512/2541/2541991.png',
+    image: shakesImage ,
   },
 ];
 

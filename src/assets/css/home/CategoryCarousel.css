@@ -1,0 +1,12 @@
+.category-carousel {
+  max-width: 1200px;
+}
+
+.category-item {
+  padding: 10px;
+}
+
+
+.category-item img:hover {
+  transform: scale(1.08);
+}
